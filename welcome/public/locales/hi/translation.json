@@ -1,0 +1,7 @@
+{
+    "description": {
+        "line1": "आप एक बहुभाषी वेबसाइट पर हैं <1>{{name}}</1>",
+        "line2": "यह वेबसाइट कई भाषाओं में उपलब्ध है"
+    },
+    "greeting": "Namaskaram, Swagatham!"
+}

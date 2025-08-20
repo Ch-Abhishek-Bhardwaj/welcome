@@ -1,0 +1,7 @@
+{
+    "description": {
+        "line1": "You are watching a multilingual website by <1>{{name}}</1>",
+        "line2": "This website is available in multiple languages"
+    },
+    "greeting": "Hello, Welcome!"
+}
